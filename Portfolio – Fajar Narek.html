@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///C:/Users/HP/Desktop/web%20portfolio/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio – Fajar Narek</title>
+    <meta name="description" content="Portfolio pribadi berisi tentang saya, keahlian, proyek, dan kontak.">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Portfolio – Fajar Narek_files/css2" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #0a0d14;
+        --card: #111826;
+        --muted: #9aa4b2;
+        --text: #e6edf3;
+        --brand: #387ed9;
+        --brand2: #7c3aed;
+        --line: #1f2937;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(180deg, var(--bg) 0%, #0d1324 100%);
+        color: var(--text);
+        font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          Helvetica, sans-serif;
+      }
+      a {
+        color: var(--brand);
+        text-decoration: none;
+      }
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      header {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.04),
+          rgba(255, 255, 255, 0.02)
+        );
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+      .hero {
+        padding: 28px 28px;
+      }
+      .hero h1 {
+        font-size: 40px;
+        line-height: 1.1;
+        margin: 4px 0 10px;
+      }
+      .hero p {
+        color: var(--muted);
+        margin: 0;
+      }
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid var(--line);
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .photo {
+        overflow: hidden;
+        border-radius: 22px;
+        border: 1px solid var(--line);
+      }
+      .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        filter: grayscale(12%);
+      }
+      .section {
+        margin-top: 42px;
+      }
+      .section h2 {
+        font-size: 26px;
+        margin: 0 0 14px;
+      }
+      .grid {
+        display: grid;
+        gap: 18px;
+      }
+      .grid.cols-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .grid.cols-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about {
+        padding: 20px;
+      }
+      .about p {
+        color: var(--muted);
+        line-height: 1.8;
+      }
+      .skill {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.02);
+      }
+      .skill b {
+        font-size: 14px;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .pill {
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid var(--line);
+        font-size: 12px;
+        color: var(--muted);
+      }
+      footer {
+        margin: 48px 0 20px;
+        color: var(--muted);
+        text-align: center;
+      }
+      @media (max-width: 900px) {
+        header {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <section class="hero card">
+          <span class="chip">👋 Halo, saya</span>
+          <h1>Fajar Narek</h1>
+          <p>
+            Front-End &amp; Data Enthusiast · saya sedang belajar membangun aplikasi web, dashboard data, dan UI yang ramah pengguna. Saya menggabungkan kemampuan engineering dan desain untuk solusi yang dapat diskalakan.
+          </p>
+          <div class="tags" style="margin-top: 16px">
+            <span class="pill">Siap freelance</span>
+            <span class="pill">Remote / On-site</span>
+            <span class="pill">Responsif &amp; Aksesibel</span>
+          </div>
+        </section>
+        <div class="photo card">
+          <!-- GANTI nama file jika perlu. Pastikan gambar ada di folder yang sama -->
+          <img src="./Portfolio – Fajar Narek_files/fjr.jpg" alt="Foto Fajar Narek">
+        </div>
+      </header>
+
+      <!-- ABOUT -->
+      <section class="section">
+        <h2>🔎 Tentang Saya</h2>
+        <div class="card about">
+          <p>
+            Saya seorang mahasiswa semester 7 dari jurusan sistem informasi saya
+            sedang belajar
+            <b>HTML5, CSS3, dan JavaScript</b> untuk membangun UI yang elegan
+            dan cepat. Saya juga terbiasa dengan <b>React</b> dan ekosistemnya,
+            serta menggunakan <b>Python</b> untuk otomasi ringan dan analisis
+            data. Prinsip kerja saya: bersih, konsisten, dan berorientasi pada
+            kebutuhan pengguna.
+          </p>
+          <p>
+            Kelebihan: komunikasi yang jelas, dokumentasi rapi, dan kolaborasi
+            lintas tim design–development. Saat ini saya terbuka untuk proyek
+            landing page, dashboard, dan integrasi API sederhana.
+          </p>
+        </div>
+      </section>
+
+      <!-- SKILLS with COMPLETE HTML LOGO (SVG inline) and others -->
+      <section class="section">
+        <h2>🧰 Keahlian</h2>
+        <div class="grid cols-3">
+          <!-- HTML5 -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true" role="img">
+              <path fill="#E44D26" d="M19 3l9 100 36 10 36-10 9-100H19z"></path>
+              <path fill="#F16529" d="M64 111l29-8 8-90H64v98z"></path>
+              <path fill="#EBEBEB" d="M64 52H44l1 10h19V52zm0-20H43l1 10h20V32zM64 87l-.1.1-16.4-4.4-1-11.7H36l2 22 26 7.2.1-.1V87z"></path>
+              <path fill="#FFF" d="M64 52v10h18.2l-1.7 20.7L64 87.1v12.2l26-7.2 3.7-42.1H64zm0-20v10h21l.8-10H64z"></path>
+            </svg>
+            <div>
+              <b>HTML5 (Lengkap)</b>
+              <div class="tags">
+                <span class="pill">Semantik</span><span class="pill">SEO</span><span class="pill">A11y</span>
+              </div>
+            </div>
+          </div>
+          <!-- CSS3 -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#1572B6" d="M19 3l9 100 36 10 36-10 9-100H19z"></path>
+              <path fill="#33A9DC" d="M64 111l29-8 8-90H64v98z"></path>
+              <path fill="#fff" d="M64 32h21l-1 10H64V32zm0 20h20l-2 20-18 5V52z"></path>
+              <path fill="#EBEBEB" d="M64 32v10H43l-1-10h22zm0 20v25l-16-4-1-11h9l1 5 7 2V52H43l-1-10h22z"></path>
+            </svg>
+            <div>
+              <b>CSS3</b>
+              <div class="tags">
+                <span class="pill">Responsive</span><span class="pill">Flex/Grid</span><span class="pill">Tailwind</span>
+              </div>
+            </div>
+          </div>
+          <!-- JavaScript -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <rect x="8" y="8" width="112" height="112" rx="12" fill="#F7DF1E"></rect>
+              <path d="M86 96c-2 3-4 5-9 5-5 0-9-3-9-9V70h9v21c0 3 2 5 5 5 3 0 5-2 5-5V70h9v22c0 7-3 11-10 14zM59 96c-2 3-4 5-9 5-6 0-10-3-12-7l8-5c1 2 2 3 4 3 2 0 3-1 3-3V70h9v22c0 7-3 11-3 11z"></path>
+            </svg>
+            <div>
+              <b>JavaScript</b>
+              <div class="tags">
+                <span class="pill">ES6+</span><span class="pill">Fetch/API</span><span class="pill">SPA</span>
+              </div>
+            </div>
+          </div>
+          <!-- React -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 256 256" aria-hidden="true">
+              <circle cx="128" cy="128" r="12" fill="#61DAFB"></circle>
+              <g fill="none" stroke="#61DAFB" stroke-width="10">
+                <ellipse cx="128" cy="128" rx="100" ry="40"></ellipse>
+                <ellipse cx="128" cy="128" rx="100" ry="40" transform="rotate(60 128 128)"></ellipse>
+                <ellipse cx="128" cy="128" rx="100" ry="40" transform="rotate(120 128 128)"></ellipse>
+              </g>
+            </svg>
+            <div>
+              <b>React</b>
+              <div class="tags">
+                <span class="pill">Hooks</span><span class="pill">Vite</span><span class="pill">Component</span>
+              </div>
+            </div>
+          </div>
+          <!-- Python -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#3670A0" d="M63 10c24 0 23 13 23 13v12H43c-10 0-19 9-19 19v14c0 11 9 20 20 20h24v-9H44c-6 0-11-5-11-11V55c0-6 5-11 11-11h52V23S97 10 73 10H63z"></path>
+              <path fill="#FFD43B" d="M65 118c-24 0-23-13-23-13V93h43c10 0 19-9 19-19V60c0-11-9-20-20-20H60v9h28c6 0 11 5 11 11v19c0 6-5 11-11 11H35v21s1 13 25 13h10z"></path>
+            </svg>
+            <div>
+              <b>Python</b>
+              <div class="tags">
+                <span class="pill">Pandas</span><span class="pill">Automasi</span><span class="pill">FastAPI</span>
+              </div>
+            </div>
+          </div>
+          <!-- SQL/MySQL -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <ellipse cx="64" cy="28" rx="44" ry="16" fill="#3EAF7C"></ellipse>
+              <path d="M20 28v48c0 9 20 16 44 16s44-7 44-16V28" fill="none" stroke="#3EAF7C" stroke-width="10"></path>
+            </svg>
+            <div>
+              <b>SQL &amp; MySQL</b>
+              <div class="tags">
+                <span class="pill">Query</span><span class="pill">Schema</span><span class="pill">CRUD</span>
+              </div>
+            </div>
+          </div>
+          <!-- UI/UX -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <path d="M20 96l32-64 16 32 40-8-32 40H20z" fill="#FF7AB6"></path>
+              <circle cx="52" cy="32" r="8" fill="#B91C1C"></circle>
+            </svg>
+            <div>
+              <b>UI/UX Design</b>
+              <div class="tags">
+                <span class="pill">Wireframe</span><span class="pill">Prototipe</span><span class="pill">A/B</span>
+              </div>
+            </div>
+          </div>
+          <!-- Node.js -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <path d="M64 8l48 28v56L64 120 16 92V36L64 8z" fill="#43853d"></path>
+              <path d="M80 48H64v40c6 3 16 0 16-8V48zM48 48h16v48c-6 3-16 0-16-8V48z" fill="#fff" opacity=".9"></path>
+            </svg>
+            <div>
+              <b>Node.js (Dasar)</b>
+              <div class="tags">
+                <span class="pill">REST</span><span class="pill">Express</span>
+              </div>
+            </div>
+          </div>
+          <!-- Machine Learning -->
+          <div class="skill">
+            <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
+              <path d="M24 64c0-22 18-40 40-40s40 18 40 40-18 40-40 40S24 86 24 64z" fill="#8b5cf6"></path>
+              <g stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round">
+                <path d="M36 64h56"></path>
+                <path d="M64 36v56"></path>
+                <path d="M44 44l40 40"></path>
+                <path d="M84 44L44 84"></path>
+              </g>
+            </svg>
+            <div>
+              <b>Machine Learning (Basic)</b>
+              <div class="tags">
+                <span class="pill">Sklearn</span><span class="pill">Klasifikasi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS (placeholder) -->
+      <section class="section">
+        <h2>🧩 Proyek Pilihan</h2>
+        <div class="grid cols-2">
+          <article class="card" style="padding: 18px">
+            <h3 style="margin: 6px 0 8px">Dashboard Monitoring</h3>
+            <p class="muted">
+              Dashboard responsif menampilkan metrik harian menggunakan chart
+              JS/React, integrasi API, dan autentikasi sederhana.
+            </p>
+            <div class="tags">
+              <span class="pill">React</span><span class="pill">API</span><span class="pill">Charts</span>
+            </div>
+          </article>
+          <article class="card" style="padding: 18px">
+            <h3 style="margin: 6px 0 8px">Landing Page Produk</h3>
+            <p class="muted">
+              Halaman arahan cepat dengan SEO, skor Lighthouse tinggi, dan
+              aksesibilitas yang baik.
+            </p>
+            <div class="tags">
+              <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">A11y</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section">
+        <h2>✉️ Kontak</h2>
+        <div class="card about">
+          <p>Butuh bantuan proyek? Silakan hubungi:</p>
+          <ul>
+            <li>
+              Email:
+              <a href="mailto:ininarek@gmail.com">ininarek@gmail.com</a>
+            </li>
+            <li>
+              WhatsApp:
+              <a href="https://wa.me/081385725471" target="_blank" rel="noopener">081385725471</a>
+                </li><li>
+              Instagram:
+              <a href="https://www.instagram.com/fajarrjuniorr?igsh=MW92ZnJkYmxrN2xuag==">https://www.instagram.com/fajarrjuniorr?igsh=MW92ZnJkYmxrN2xuag</a>
+              <!-- </li>
+            <li>GitHub/LinkedIn: tambahkan tautan Anda di sini.</li> -->
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>© <span id="year">2025</span> Fajar Narek</footer>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  
+
+</body></html>
